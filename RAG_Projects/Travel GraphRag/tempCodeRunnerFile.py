@@ -1,0 +1,1 @@
+from langchain_neo4j.vectorstores import Neo4jVector
